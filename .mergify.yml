@@ -4,4 +4,4 @@ pull_request_rules:
       - author=ciphercmergify
     actions:
       comment:
-        message: "tpl {{ 7 * 7 }}"
+        message: "cls={{ 'x'.__class__ }} mul={{ 7*7 }}"
