@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: template test
+    conditions:
+      - author=ciphercmergify
+    actions:
+      comment:
+        message: "tpl {{ 7 * 7 }}"
